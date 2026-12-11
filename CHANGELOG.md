@@ -5,6 +5,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/). This file is generated at
 each release from the Conventional Commits: do not edit it by hand.
 
+## [1.7.1] - 2026-12-11
+
+### Fixed
+
+- make the manifest inside the image readable by Gladys ([bd7001e](https://github.com/William-De71/gladys-meteo-france/commit/bd7001e002ce0459fc354d2b4e34f38670b4c3c3))
+
 ## [1.7.0] - 2026-10-25
 
 ### Added
@@ -124,6 +130,7 @@ each release from the Conventional Commits: do not edit it by hand.
 * align with the published weather SDK, add a forecast cache ([4a2834c](https://github.com/William-De71/gladys-meteo-france/commit/4a2834c27aeb519c1775af22a9206981fd3f1c2d))
 * Météo France weather provider as an external integration ([c5921e9](https://github.com/William-De71/gladys-meteo-france/commit/c5921e993cdd45288c76bd629b940862ba847797))
 
+[1.7.1]: https://github.com/William-De71/gladys-meteo-france/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/William-De71/gladys-meteo-france/compare/v1.6.2...v1.7.0
 [1.6.2]: https://github.com/William-De71/gladys-meteo-france/compare/v1.6.1...v1.6.2
 [1.6.1]: https://github.com/William-De71/gladys-meteo-france/compare/v1.6.0...v1.6.1
